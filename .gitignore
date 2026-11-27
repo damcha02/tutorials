@@ -1,0 +1,11 @@
+# Only the tutorial code is published. The video pipeline (render.py, tts.py,
+# script.py, captures, audio, out, .venv) lives in this folder but is not tracked.
+/*
+!/.gitignore
+!/README.md
+!/*/
+/*/*
+!/*/README.md
+!/*/steps/
+/*/steps/*
+!/*/steps/*.cpp
