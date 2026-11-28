@@ -9,3 +9,9 @@
 !/*/steps/
 /*/steps/*
 !/*/steps/*.cpp
+# Spot the Bug: published as spot-the-bug/NN-topic/{bug,fix}.cpp; the episode's
+# pipeline folder (spotbug/) stays private.
+/spotbug/
+!/spot-the-bug/*/
+/spot-the-bug/*/*
+!/spot-the-bug/*/*.cpp
